@@ -9,7 +9,7 @@ Select pages in the sidebar of the Wiki.
 
 | Advanced Netherite is currently available for: |
 |------------------------------------------------|
-| 1.16.3 / 1.16.4 / 1.16.5 |
+| [1.16.3](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite/files/all?filter-status=1&filter-game-version=2020709689%3A8056) / [1.16.4](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite/files/all?filter-status=1&filter-game-version=2020709689%3A8134) / [1.16.5](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite/files/all?filter-status=1&filter-game-version=2020709689%3A8203) |
 
 
 ###### Note: This mod is Forge only and I have no plans on porting it to Fabric.
@@ -28,4 +28,3 @@ Select pages in the sidebar of the Wiki.
 
 ##### Recommended mods
 [Just Enough Items (JEI) (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/jei)
-
