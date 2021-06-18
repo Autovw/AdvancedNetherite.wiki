@@ -1,0 +1,31 @@
+![Banner](https://i.postimg.cc/d0MjycfS/background-advancednetherite.png)
+# Welcome to the official Advanced Netherite Wiki!
+
+Read everything you need to know about the Advanced Netherite mod here!
+
+Select pages in the sidebar of the Wiki.
+
+![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
+
+| Advanced Netherite is currently available for: |
+|------------------------------------------------|
+| 1.16.3 / 1.16.4 / 1.16.5 |
+
+
+###### Note: This mod is Forge only and I have no plans on porting it to Fabric.
+
+![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
+### 💾 Official download sources:
+##### These are te only official download sources, do _not_ trust any other download sources.
+* #### [Download the mod on CurseForge!](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
+* #### [Download the mod on GitHub!](https://github.com/Autovw/AdvancedNetherite/releases)
+
+![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
+##### Supported mods
+[Catalogue by MrCrayfish (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/catalogue)
+
+[Configured by MrCrayfish (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/configured)
+
+##### Recommended mods
+[Just Enough Items (JEI) (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/jei)
+
