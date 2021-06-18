@@ -1,0 +1,5 @@
+Getting started
+* [Home](https://github.com/Autovw/AdvancedNetherite/wiki)
+
+Everything you need to know
+* [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
