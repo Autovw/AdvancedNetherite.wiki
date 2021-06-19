@@ -4,3 +4,4 @@ Getting started
 
 Everything you need to know
 * [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
+* [Tools](https://github.com/Autovw/AdvancedNetherite/wiki/Tools)
