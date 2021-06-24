@@ -1,4 +1,4 @@
-Updated as of version 1.0.0
+Updated as of version 1.2.0
 
 By default Advanced Netherite adds in these types of armor:
 * Helmet
@@ -27,19 +27,19 @@ Advanced list of Armors:
 
 | Name                       | Item ID                    | Icon |Durability|Armor points|Toughness|
 |----------------------------|----------------------------|------|----------|------------|---------|
-|Netherite/Iron Helmet       |netherite_iron_helmet       |      |418       |3           |3.25     |
-|Netherite/Iron Chestplate   |netherite_iron_chestplate   |      |608       |8           |3.25     |
-|Netherite/Iron Leggings     |netherite_iron_leggings     |      |570       |6           |3.25     |
-|Netherite/Iron Boots        |netherite_iron_boots        |      |494       |3           |3.25     |
-|Netherite/Gold Helmet       |netherite_gold_helmet       |      |429       |3           |3.5      |
-|Netherite/Gold Chestplate   |netherite_gold_chestplate   |      |624       |8           |3.5      |
-|Netherite/Gold Leggings     |netherite_gold_leggings     |      |585       |6           |3.5      |
-|Netherite/Gold Boots        |netherite_gold_boots        |      |507       |3           |3.5      |
-|Netherite/Emerald Helmet    |netherite_emerald_helmet    |      |451       |3           |3.75     |
-|Netherite/Emerald Chestplate|netherite_emerald_chestplate|      |656       |8           |3.75     |
-|Netherite/Emerald Leggings  |netherite_emerald_leggings  |      |615       |6           |3.75     |
-|Netherite/Emerald Boots     |netherite_emerald_boots     |      |533       |3           |3.75     |
-|Netherite/Diamond Helmet    |netherite_diamond_helmet    |      |495       |3           |4        |
-|Netherite/Diamond Chestplate|netherite_diamond_chestplate|      |720       |8           |4        |
-|Netherite/Diamond Leggings  |netherite_diamond_leggings  |      |675       |6           |4        |
-|Netherite/Diamond Boots     |netherite_diamond_boots     |      |585       |3           |4        |
+|Netherite/Iron Helmet       |netherite_iron_helmet       |      |429       |3           |3.25     |
+|Netherite/Iron Chestplate   |netherite_iron_chestplate   |      |624       |8           |3.25     |
+|Netherite/Iron Leggings     |netherite_iron_leggings     |      |585       |6           |3.25     |
+|Netherite/Iron Boots        |netherite_iron_boots        |      |507       |3           |3.25     |
+|Netherite/Gold Helmet       |netherite_gold_helmet       |      |451       |3           |3.5      |
+|Netherite/Gold Chestplate   |netherite_gold_chestplate   |      |656       |8           |3.5      |
+|Netherite/Gold Leggings     |netherite_gold_leggings     |      |615       |6           |3.5      |
+|Netherite/Gold Boots        |netherite_gold_boots        |      |533       |3           |3.5      |
+|Netherite/Emerald Helmet    |netherite_emerald_helmet    |      |473       |3           |3.75     |
+|Netherite/Emerald Chestplate|netherite_emerald_chestplate|      |688       |8           |3.75     |
+|Netherite/Emerald Leggings  |netherite_emerald_leggings  |      |645       |6           |3.75     |
+|Netherite/Emerald Boots     |netherite_emerald_boots     |      |559       |3           |3.75     |
+|Netherite/Diamond Helmet    |netherite_diamond_helmet    |      |517       |3           |4        |
+|Netherite/Diamond Chestplate|netherite_diamond_chestplate|      |752       |8           |4        |
+|Netherite/Diamond Leggings  |netherite_diamond_leggings  |      |705       |6           |4        |
+|Netherite/Diamond Boots     |netherite_diamond_boots     |      |611       |3           |4        |
