@@ -1,4 +1,4 @@
-Updated as of version 1.0.0
+Updated as of version 1.2.0
 
 By default Advanced Netherite adds in these types of tools:
 * Axe
