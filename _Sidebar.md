@@ -6,3 +6,7 @@ Everything you need to know
 * [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
 * [Armors](https://github.com/Autovw/AdvancedNetherite/wiki/Armors)
 * [Tools](https://github.com/Autovw/AdvancedNetherite/wiki/Tools)
+
+Development
+* [Developing](https://github.com/Autovw/AdvancedNetherite/wiki/Developing)
+  * [List of versions](https://github.com/Autovw/AdvancedNetherite/wiki/List-of-versions)
