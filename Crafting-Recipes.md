@@ -1,4 +1,4 @@
-Updated as of version 1.0.0
+Updated as of version 1.2.0
 
 ### Ingots
 <img src="https://i.postimg.cc/dQ9mwtGn/netherite-iron-from-vanilla.png" width="300" />
@@ -44,6 +44,26 @@ Updated as of version 1.0.0
 <img src="https://media.giphy.com/media/wYr395fVghWjkWWrYc/giphy.gif" width="300" />
 
 ### Armors
+#### Helmets
+<img src="https://i.postimg.cc/PxSkdHTM/smithing-netherite-iron-helmet-from-vanilla.png" width="300" />
+<img src="https://media.giphy.com/media/hqk6DyqgLzg7C38GfG/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/aYrOUJVdUX0Ov3wpAy/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/gH6EEItOt6Bv3u4cvK/giphy.gif" width="300" />
 
-Work in progress...
-Use [Just Enough Item (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) mod to view all the crafting recipes in the game!
+#### Chestplates
+<img src="https://i.postimg.cc/yxWCdGNC/smithing-netherite-iron-chestplate-from-vanilla.png" width="300" />
+<img src="https://media.giphy.com/media/N05wUCx2xTrTg8eNQI/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/AyVD0OSItdT83pWg7Y/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/KdAmZ4BzmWsiwxToOs/giphy.gif" width="300" />
+
+#### Leggings
+<img src="https://i.postimg.cc/D0DkbcWJ/smithing-netherite-iron-leggings-from-vanilla.png" width="300" />
+<img src="https://media.giphy.com/media/lpIiaiCspUVgyLTJr9/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/OjA98VqhZrhiHGZFsp/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/VVym5YT4iuZTSF5Lxh/giphy.gif" width="300" />
+
+#### Boots
+<img src="https://i.postimg.cc/k4JmrG34/smithing-netherite-iron-boots-from-vanilla.png" width="300" />
+<img src="https://media.giphy.com/media/hokx0LHDgHyr24GiB6/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/lO0JdalUEijs49sM7b/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/bg3zMnXmgdzrpUJeHp/giphy.gif" width="300" />
