@@ -1,3 +1,5 @@
+![Banner](https://i.postimg.cc/63RfZkWx/Advanced-Netherite-Armors.png)
+
 Updated as of version 1.2.0
 
 By default Advanced Netherite adds in these types of armor:
