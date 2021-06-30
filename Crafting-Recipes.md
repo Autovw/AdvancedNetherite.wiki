@@ -1,4 +1,4 @@
-Updated as of version 1.2.0
+Updated as of version 1.3.0
 
 ### Ingots
 <img src="https://i.postimg.cc/dQ9mwtGn/netherite-iron-from-vanilla.png" width="300" />
