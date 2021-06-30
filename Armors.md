@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/63RfZkWx/Advanced-Netherite-Armors.png)
 
-Updated as of version 1.2.0
+Updated as of version 1.3.0
 
 By default Advanced Netherite adds in these types of armor:
 * Helmet
@@ -8,17 +8,25 @@ By default Advanced Netherite adds in these types of armor:
 * Leggings
 * Boots
 
-Every tool is available as:
+Every type of armor is available as:
 * Netherite/Iron
 * Netherite/Gold
 * Netherite/Emerald
 * Netherite/Diamond
 
+Every armor tier has its own abilities.
+
 ### Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
 
+### Enderman
+Enderman behave passive towards players wearing Netherite/Emerald Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+Enderman will also behave passive towards players wearing Netherite/Diamond Armor, but this is turned off in [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration) by default.
+
 ### Piglins
 Piglins are attracted to Netherite/Gold items and will put them in their inventory after inspecting them.
+Piglins also behave passive towards players wearing Netherite/Gold Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+Piglins will also behave passive towards players wearing Netherite/Diamond Armor, but this is turned off in [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration) by default.
 
 ### Repairing
 Every armor can be repaired with the material it's made from. For example: A Netherite/Gold Chestplate can be repaired using a Netherite/Gold Ingot.
