@@ -2,7 +2,7 @@
 
 As of version 1.3.0 Advanced Netherite has a config system!
 
-The config file is stored inside ``advancednetherite-{mod-version}-{mc-version}.jar\com\autovw\advancednetherite\config\``.
+The config file is stored inside ``C:\Users\{USER}\AppData\Roaming\.minecraft\config``.
 Even though it's possible to edit the config files manually, I recommend you install [Configured](https://www.curseforge.com/minecraft/mc-mods/configured), which is a mod that allows you to modify the configuration file within Minecraft's main menu.
 
 I also recommend installing [Catalogue](https://www.curseforge.com/minecraft/mc-mods/catalogue), which is a mod that improves Forge's mod menu.
