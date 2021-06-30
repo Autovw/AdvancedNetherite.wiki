@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.3.0
+Changelog:
+````markdown
++ Added Config system.
++ Added Armor Config.
+* Updated support for Configured mod.
+* Endermans will no longer attack players wearing Netherite/Emerald Armor. Can be turned off in the config.
+* Endermans and Piglins won't attack players wearing Netherite/Diamond Armor. Needs to be turned on in the config!
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3370881
+````
+
+***
+
 #### Advanced Netherite 1.2.0
 Changelog:
 ````markdown
