@@ -7,6 +7,7 @@ Everything you need to know
 * [Armors](https://github.com/Autovw/AdvancedNetherite/wiki/Armors)
 * [Tools](https://github.com/Autovw/AdvancedNetherite/wiki/Tools)
 
-Development
+Development/Technical stuff
+* [Configuration](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration)
 * [Developing](https://github.com/Autovw/AdvancedNetherite/wiki/Developing)
   * [List of versions](https://github.com/Autovw/AdvancedNetherite/wiki/List-of-versions)
