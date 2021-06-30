@@ -14,7 +14,7 @@ repositories {
 }
 
 // file_id
-// 1.2.0-1.16.5: 3363013
+// 1.3.0-1.16.5: 3370881
 
 dependencies {
     compile fg.deobf('curse.maven:advancednetherite-495336:<file_id>')
@@ -32,7 +32,7 @@ When creating an add-on for _Advanced Netherite_ you will also need to add some 
 [[dependencies.<your_mod_id>]]
     modId="advancednetherite"
     mandatory=true #or false if you don't use any content from this mod.
-    versionRange="[1.2.0,)"
+    versionRange="[1.3.0,)"
     ordering="NONE"
     side="BOTH"
 ```
