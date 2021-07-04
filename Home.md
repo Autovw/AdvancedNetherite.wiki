@@ -1,4 +1,4 @@
-![Banner](https://i.postimg.cc/d0MjycfS/background-advancednetherite.png)
+[![Banner](https://i.postimg.cc/d0MjycfS/background-advancednetherite.png)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
 # Welcome to the official Advanced Netherite Wiki!
 
 Read everything you need to know about the Advanced Netherite mod here!
