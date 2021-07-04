@@ -21,10 +21,17 @@ Select pages in the sidebar of the Wiki.
 * #### [Download the mod on GitHub!](https://github.com/Autovw/AdvancedNetherite/releases)
 
 ![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
-##### Supported mods
+#### Supported mods
 [Catalogue by MrCrayfish (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/catalogue)
 
 [Configured by MrCrayfish (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/configured)
 
-##### Recommended mods
+#### Recommended mods
 [Just Enough Items (JEI) (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/jei)
+
+![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
+### 🧩 Supported Add-ons and Datapacks
+_Click on the images for the download source!_
+[![Ancient Debris Barter](https://i.postimg.cc/9X4B3tRN/1920x319-ancient-debris-barter-datapack-banner.png)](https://github.com/Autovw/AncientDebrisBarterDatapack/wiki)
+
+[![Easier Advanced Netherite Recipes](https://i.postimg.cc/NfsMmNzj/1920x319-easier-advanced-netherite-recipes-datapack-banner.png)](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/wiki)
