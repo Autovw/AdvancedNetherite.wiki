@@ -33,5 +33,4 @@ Select pages in the sidebar of the Wiki.
 ### 🧩 Supported Add-ons and Datapacks
 _Click on the images for the download source!_
 [![Ancient Debris Barter](https://i.postimg.cc/9X4B3tRN/1920x319-ancient-debris-barter-datapack-banner.png)](https://github.com/Autovw/AncientDebrisBarterDatapack/wiki)
-
 [![Easier Advanced Netherite Recipes](https://i.postimg.cc/NfsMmNzj/1920x319-easier-advanced-netherite-recipes-datapack-banner.png)](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/wiki)
