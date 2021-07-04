@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.4.0
+Changelog:
+````markdown
++ Added more Armor Points to the Netherite Armor sets.
+* Completely changed the tags/crafting recipe system.
+* Tweaked armor and tool enchantibility.
+* Netherite/Diamond Armor is now Ultimate armor by default, can be turned off in the config.
+* Fixed registry order for the creative inventory tab.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.16.3 / 1.16.4 / 1.16.5: 3376161
+````
+
+***
+
 #### Advanced Netherite 1.3.0
 Changelog:
 ````markdown
