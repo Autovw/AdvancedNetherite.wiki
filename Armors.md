@@ -2,21 +2,17 @@
 
 Updated as of version 1.4.0
 
-By default Advanced Netherite adds in these types of armor:
-* Helmet
-* Chestplate
-* Leggings
-* Boots
+### ⚔️ Tiers of Netherite Armor and Special Abilities
+* **Netherite/Iron**
+* **Netherite/Gold**
+  * Piglins will behave passive towards players wearing Netherite/Gold.
+* **Netherite/Emerald**
+  * Endermans will behave passive towards players wearing Netherite/Emerald.
+* **Netherite/Diamond**
+  * Piglins will behave passive towards players wearing Netherite/Diamond.
+  * Endermans will behave passive towards players wearing Netherite/Diamond.
 
-Every type of armor is available as:
-* Netherite/Iron
-* Netherite/Gold
-* Netherite/Emerald
-* Netherite/Diamond
-
-Every armor tier has its own abilities.
-
-### Crafting recipes
+### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
 
 ### Enderman
@@ -26,28 +22,28 @@ Enderman behave passive towards players wearing Netherite/Emerald and Netherite/
 Piglins are attracted to Netherite/Gold items and will put them in their inventory after inspecting them.
 Piglins also behave passive towards players wearing Netherite/Gold and Netherite/Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
 
-### Repairing
+### ⚒ Repairing
 Every armor can be repaired with the material it's made from. For example: A Netherite/Gold Chestplate can be repaired using a Netherite/Gold Ingot.
 
 ***
 
 Advanced list of Armors:
 
-| Name                       | Item ID                    | Icon |Durability|Armor points|Toughness|
-|----------------------------|----------------------------|------|----------|------------|---------|
-|Netherite/Iron Helmet       |netherite_iron_helmet       |      |429       |4           |3.5      |
-|Netherite/Iron Chestplate   |netherite_iron_chestplate   |      |624       |8           |3.5      |
-|Netherite/Iron Leggings     |netherite_iron_leggings     |      |585       |6           |3.5      |
-|Netherite/Iron Boots        |netherite_iron_boots        |      |507       |4           |3.5      |
-|Netherite/Gold Helmet       |netherite_gold_helmet       |      |451       |4           |3.5      |
-|Netherite/Gold Chestplate   |netherite_gold_chestplate   |      |656       |9           |3.5      |
-|Netherite/Gold Leggings     |netherite_gold_leggings     |      |615       |7           |3.5      |
-|Netherite/Gold Boots        |netherite_gold_boots        |      |533       |4           |3.5      |
-|Netherite/Emerald Helmet    |netherite_emerald_helmet    |      |473       |4           |3.5      |
-|Netherite/Emerald Chestplate|netherite_emerald_chestplate|      |688       |9           |3.5      |
-|Netherite/Emerald Leggings  |netherite_emerald_leggings  |      |645       |7           |3.5      |
-|Netherite/Emerald Boots     |netherite_emerald_boots     |      |559       |4           |3.5      |
-|Netherite/Diamond Helmet    |netherite_diamond_helmet    |      |517       |5           |4        |
-|Netherite/Diamond Chestplate|netherite_diamond_chestplate|      |752       |9           |4        |
-|Netherite/Diamond Leggings  |netherite_diamond_leggings  |      |705       |7           |4        |
-|Netherite/Diamond Boots     |netherite_diamond_boots     |      |611       |5           |4        |
+| Name                       | Item ID                    | Icon |[Durability](https://minecraft.fandom.com/wiki/Armor#Durability)|[Armor points](https://minecraft.fandom.com/wiki/Armor#Defense_points)|[Toughness](https://minecraft.fandom.com/wiki/Armor#Armor_toughness)|[Enchantability](https://minecraft.fandom.com/wiki/Enchanting_mechanics#Enchantability)|
+|----------------------------|----------------------------|------|----------|------------|---------|--------------|
+|Netherite/Iron Helmet       |netherite_iron_helmet       |![NIH](https://i.postimg.cc/ncnVhqTf/netherite-iron-helmet.png)       |429       |4           |3.5      | 15 |
+|Netherite/Iron Chestplate   |netherite_iron_chestplate   |![NIC](https://i.postimg.cc/DzvwpLJc/netherite-iron-chestplate.png)   |624       |8           |3.5      | 15 |
+|Netherite/Iron Leggings     |netherite_iron_leggings     |![NIL](https://i.postimg.cc/qqRm1b4d/netherite-iron-leggings.png)     |585       |6           |3.5      | 15 |
+|Netherite/Iron Boots        |netherite_iron_boots        |![NIB](https://i.postimg.cc/MZC1fdH4/netherite-iron-boots.png)        |507       |4           |3.5      | 15 |
+|Netherite/Gold Helmet       |netherite_gold_helmet       |![NGH](https://i.postimg.cc/wjG92Zz9/netherite-gold-helmet.png)       |451       |4           |3.5      | 25 |
+|Netherite/Gold Chestplate   |netherite_gold_chestplate   |![NGC](https://i.postimg.cc/zXhvyJYT/netherite-gold-chestplate.png)   |656       |9           |3.5      | 25 |
+|Netherite/Gold Leggings     |netherite_gold_leggings     |![NGL](https://i.postimg.cc/L5bxwt8g/netherite-gold-leggings.png)     |615       |7           |3.5      | 25 |
+|Netherite/Gold Boots        |netherite_gold_boots        |![NGB](https://i.postimg.cc/qv0njq8x/netherite-gold-boots.png)        |533       |4           |3.5      | 25 |
+|Netherite/Emerald Helmet    |netherite_emerald_helmet    |![NEH](https://i.postimg.cc/kg4nx9kj/netherite-emerald-helmet.png)    |473       |4           |3.5      | 20 |
+|Netherite/Emerald Chestplate|netherite_emerald_chestplate|![NEC](https://i.postimg.cc/htbG0pjj/netherite-emerald-chestplate.png)|688       |9           |3.5      | 20 |
+|Netherite/Emerald Leggings  |netherite_emerald_leggings  |![NEL](https://i.postimg.cc/8kKX7Smk/netherite-emerald-leggings.png)  |645       |7           |3.5      | 20 |
+|Netherite/Emerald Boots     |netherite_emerald_boots     |![NEB](https://i.postimg.cc/TYngVgWP/netherite-emerald-boots.png)     |559       |4           |3.5      | 20 |
+|Netherite/Diamond Helmet    |netherite_diamond_helmet    |![NDH](https://i.postimg.cc/dtnskDSk/netherite-diamond-helmet.png)    |517       |5           |4        | 15 |
+|Netherite/Diamond Chestplate|netherite_diamond_chestplate|![NDC](https://i.postimg.cc/pLtT8gP4/netherite-diamond-chestplate.png)|752       |9           |4        | 15 |
+|Netherite/Diamond Leggings  |netherite_diamond_leggings  |![NDL](https://i.postimg.cc/FsYWcBTy/netherite-diamond-leggings.png)  |705       |7           |4        | 15 |
+|Netherite/Diamond Boots     |netherite_diamond_boots     |![NDB](https://i.postimg.cc/7PGgLpH0/netherite-diamond-boots.png)     |611       |5           |4        | 15 |
