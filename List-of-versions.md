@@ -2,6 +2,27 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.5.0
+Changelog:
+````markdown
++ ✨ Added tooltips to the armor sets to display the armor perks.
++ ✨ Lodestones can now be crafted using ingots from the mod.
++ 🎨 Improved sword textures.
++ 🎨 Slightly improved Netherite/Gold Ingot texture.
++ 🎨 Slightly improved mod logo. (Catalogue mod only!)
++ ⚡ Improved the tags system to allow for better cross-mod resource compatibility.
+* ⬆️ Increased speed of Netherite/Diamond tools.
+* 🐛 Moved the datapack to the correct place.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3405129
+1.16.3 / 1.16.4 / 1.16.5: 3405128
+````
+
+***
+
 #### Advanced Netherite 1.4.0
 Changelog:
 ````markdown
