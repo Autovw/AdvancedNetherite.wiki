@@ -2,6 +2,19 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.5.1
+Changelog:
+````markdown
+* 🔥 Blocks no longer utilize ToolType to prevent crash on Forge 37.0.31 and above.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3422039
+````
+
+***
+
 #### Advanced Netherite 1.5.0
 Changelog:
 ````markdown
