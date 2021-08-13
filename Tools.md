@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/MpBjGHn2/1920x360-diamond-tools-w-logo.png)
 
-Updated as of version 1.4.0
+Updated as of version 1.6.0
 
 ### ⚔️ Tiers of Netherite Tools
 * **Netherite/Iron**
