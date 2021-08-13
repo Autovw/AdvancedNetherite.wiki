@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.6.0
+Changelog:
+````markdown
+* ✨ Added a Client Config.
+* ✨ Added a config option to disable all mod tooltips.
+* ⚡ Slightly increased speed for Netherite/Emerald and Netherite/Diamond tools.
+* 🔨 Code refactoring for improved add-on support.
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3424129
+1.16.3 / 1.16.4 / 1.16.5: 3424128
+````
+
+***
+
 #### Advanced Netherite 1.5.1
 Changelog:
 ````markdown
