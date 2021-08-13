@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/63RfZkWx/Advanced-Netherite-Armors.png)
 
-Updated as of version 1.4.0
+Updated as of version 1.6.0
 
 ### ⚔️ Tiers of Netherite Armor and Special Abilities
 * **Netherite/Iron**
@@ -24,6 +24,10 @@ Piglins also behave passive towards players wearing Netherite/Gold and Netherite
 
 ### ⚒ Repairing
 Every armor can be repaired with the material it's made from. For example: A Netherite/Gold Chestplate can be repaired using a Netherite/Gold Ingot.
+
+### Tooltips
+As of version 1.5.0 all the perks are displayed on the armor items as a tooltip. When disabling a perk it automatically removes the tooltip on the item.
+As of version 1.6.0 you can also disable all the tooltips client-side if you wish via the [config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
 
 ***
 
