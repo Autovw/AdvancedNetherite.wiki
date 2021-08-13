@@ -1,4 +1,4 @@
-Updates as of version 1.4.0
+Updated as of version 1.6.0
 
 Crafting recipes for older versions (1.0.0 - 1.3.0) can be viewed [here!](https://github.com/Autovw/BurgerMod/wiki/Classic-Crafting-Recipes)
 
@@ -69,3 +69,8 @@ Crafting recipes for older versions (1.0.0 - 1.3.0) can be viewed [here!](https:
 <img src="https://i.postimg.cc/ZnQGM54H/smithing-netherite-gold-boots-from-iron.png" width="300" />
 <img src="https://i.postimg.cc/kX63tKvp/smithing-netherite-emerald-boots-from-gold.png" width="300" />
 <img src="https://i.postimg.cc/FFnXRD3S/smithing-netherite-diamond-boots-from-emerald.png" width="300" />
+
+#### Misc
+<img src="https://media.giphy.com/media/DtWM6sEy0rG2Eu87g2/giphy.gif" width="300" />
+
+_Vanilla lodestones accept ingots from Advanced Netherite as of version 1.5.0_
