@@ -22,7 +22,7 @@ dependencies {
     compile fg.deobf('curse.maven:advancednetherite-495336:<file_id>')
 
     // 1.17.X
-    runtimeOnly fg.deobf('curse.maven:advancednetherite-495336:<file_id>')
+    inplementation fg.deobf('curse.maven:advancednetherite-495336:<file_id>')
 }
 ```
 
