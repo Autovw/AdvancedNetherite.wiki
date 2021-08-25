@@ -14,7 +14,7 @@ Axe, Hoe, Pickaxe, Shovel and Sword.
 ### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
 
-### Piglins
+### 🐽 Piglins
 Piglins are attracted to Netherite/Gold items and will put them in their inventory after inspecting them.
 
 ### ⚒ Repairing
