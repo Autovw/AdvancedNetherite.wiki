@@ -2,12 +2,29 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.7.0
+Changelog:
+````markdown
++ ⚡ Netherite/Ingot recipes are now shapeless
+* 🔨 Complete overhaul of the entire tags system (might break existing datapacks)
+* 🔨 Slightly improved the creative tab
+* 🎨 Removed dots from tooltips
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3438712
+1.16.3 / 1.16.4 / 1.16.5: 3438713
+````
+
+***
+
 #### Advanced Netherite 1.6.0
 Changelog:
 ````markdown
-* ✨ Added a Client Config.
-* ✨ Added a config option to disable all mod tooltips.
-* ⚡ Slightly increased speed for Netherite/Emerald and Netherite/Diamond tools.
++ ✨ Added a Client Config.
++ ✨ Added a config option to disable all mod tooltips.
++ ⚡ Slightly increased speed for Netherite/Emerald and Netherite/Diamond tools.
 * 🔨 Code refactoring for improved add-on support.
 ````
 
