@@ -35,3 +35,8 @@ Tip: Hover over the titles to get more information on what everything does.
 
 ### Step 6:
 If you're done, you can go back and play with the changes! :)
+
+### Do you want to disable all tooltips? This is possible client-side!
+Go to 'Client' and disable ``showTooltips``. (Advanced Netherite 1.6.0+)
+
+![ClientConfig](https://i.postimg.cc/pXkNRDMF/2021-09-11-12-18-19.png)
