@@ -1,5 +1,8 @@
-[![Banner](https://i.postimg.cc/d0MjycfS/background-advancednetherite.png)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
+[![Banner](https://i.postimg.cc/9QSbwK7q/Advanced-Netherite-Banner.png)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
 # Welcome to the official Advanced Netherite Wiki!
+
+### 📖 About
+*Advanced Netherite is a developer and vanilla friendly, open-source mod that adds in more tiers of Netherite! The goal of the mod is to extend the vanilla Minecraft experience by adding more goals to achieve.*
 
 Read everything you need to know about the Advanced Netherite mod here!
 
@@ -31,7 +34,7 @@ Select pages in the sidebar of the Wiki.
 [Just Enough Items (JEI) (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/jei)
 
 ![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
-### 🧩 Supported Add-ons and Datapacks
+### 🧩 Supported datapacks
 _Click on the images for the download source!_
 [![Ancient Debris Barter](https://i.postimg.cc/9X4B3tRN/1920x319-ancient-debris-barter-datapack-banner.png)](https://github.com/Autovw/AncientDebrisBarterDatapack/wiki)
 [![Easier Advanced Netherite Recipes](https://i.postimg.cc/NfsMmNzj/1920x319-easier-advanced-netherite-recipes-datapack-banner.png)](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/wiki)
