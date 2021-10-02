@@ -14,15 +14,11 @@ repositories {
 }
 
 // <file_id>
-// 1.7.0-1.17.1: 3438712
-// 1.7.0-1.16.5: 3438713
+// 1.8.0-1.17.1: 3478874
+// 1.8.0-1.16.5: 3478873
 
 dependencies {
-    // ForgeGradle 4 (FG4)
-    compile fg.deobf('curse.maven:advancednetherite-495336:<file_id>')
-
-    // ForgeGradle 5 (FG5)
-    inplementation fg.deobf('curse.maven:advancednetherite-495336:<file_id>')
+    implementation fg.deobf('curse.maven:advancednetherite-495336:<file_id>')
 }
 ```
 
@@ -37,7 +33,7 @@ When creating an add-on for _Advanced Netherite_ you will also need to add some 
 [[dependencies.<your_mod_id>]]
     modId="advancednetherite"
     mandatory=true #or false if this mod is not required on the user end.
-    versionRange="[1.7.0,)"
+    versionRange="[1.8.0,)"
     ordering="NONE"
     side="BOTH"
 ```
