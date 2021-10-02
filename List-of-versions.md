@@ -2,6 +2,22 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.8.0
+Changelog:
+````markdown
++ ✨ Netherite/Diamond armor perks are now configurable separately
++ ⚡ Smithing recipes now use upgrade_to_netherite_x tags to allow for better add-on compatibility
++ ⚡ Improved and optimized code
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3478874
+1.16.3 / 1.16.4 / 1.16.5: 3478873
+````
+
+***
+
 #### Advanced Netherite 1.7.0
 Changelog:
 ````markdown
