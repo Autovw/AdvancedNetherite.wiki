@@ -2,6 +2,24 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.8.1
+Changelog:
+````markdown
+* ⚡ Replaced slashes with dashes in the lang file
+* 🐛 Fixed ingot crafting recipes requiring themselves
+* 🐛 Fixed grammar typo on the endermask tooltip
+
+Thanks LonelySauce on GitHub for pointing out grammatic errors!
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3479914
+1.16.3 / 1.16.4 / 1.16.5: 3479913
+````
+
+***
+
 #### Advanced Netherite 1.8.0
 Changelog:
 ````markdown
