@@ -1,22 +1,22 @@
 ![Banner](https://i.postimg.cc/63RfZkWx/Advanced-Netherite-Armors.png)
 
-Updated as of version 1.7.0
+Updated as of version 1.8.1
 
 ### ⚔️ Tiers of Netherite Armor and Special Abilities
 * **Netherite/Iron**
 * **Netherite/Gold**
   * Piglins will behave passive towards players wearing Netherite/Gold.
 * **Netherite/Emerald**
-  * Endermans will behave passive towards players wearing Netherite/Emerald.
+  * Endermen will behave passive towards players wearing Netherite/Emerald.
 * **Netherite/Diamond**
   * Piglins will behave passive towards players wearing Netherite/Diamond.
-  * Endermans will behave passive towards players wearing Netherite/Diamond.
+  * Endermen will behave passive towards players wearing Netherite/Diamond.
 
 ### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
 
-### 👁 Enderman
-Enderman behave passive towards players wearing Netherite/Emerald and Netherite/Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+### 👁 Endermen
+Endermen behave passive towards players wearing Netherite/Emerald and Netherite/Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
 
 ### 🐽 Piglins
 Piglins are attracted to Netherite/Gold items and will put them in their inventory after inspecting them.
