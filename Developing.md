@@ -14,8 +14,8 @@ repositories {
 }
 
 // <file_id>
-// 1.8.1-1.17.1: 3479914
-// 1.8.1-1.16.5: 3479913
+// 1.8.2-1.17.1: 3480974
+// 1.8.2-1.16.5: 3480973
 
 dependencies {
     /* Minecraft dependency here! */
@@ -35,7 +35,7 @@ When creating an add-on for _Advanced Netherite_ you will also need to add some 
 [[dependencies.<your_mod_id>]]
     modId="advancednetherite"
     mandatory=true #or false if this mod is not required on the user end.
-    versionRange="[1.8.1,)"
+    versionRange="[1.8.2,)"
     ordering="NONE"
     side="BOTH"
 ```
