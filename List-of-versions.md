@@ -2,6 +2,20 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.8.2
+Changelog:
+````markdown
+* 🐛 Fixed upgrading tools and armor being cheaper as intended
+````
+
+Available Minecraft versions + file-id:
+````json
+1.17.1: 3480974
+1.16.3 / 1.16.4 / 1.16.5: 3480973
+````
+
+***
+
 #### Advanced Netherite 1.8.1
 Changelog:
 ````markdown
