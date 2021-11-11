@@ -1,4 +1,4 @@
-Updated as of version 1.8.0
+Updated as of version 1.9.0
 
 Crafting recipes for older versions (1.0.0 - 1.3.0) can be viewed [here!](https://github.com/Autovw/BurgerMod/wiki/Classic-Crafting-Recipes)
 
