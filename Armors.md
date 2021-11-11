@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/63RfZkWx/Advanced-Netherite-Armors.png)
 
-Updated as of version 1.8.1
+Updated as of version 1.9.0
 
 ### ⚔️ Tiers of Netherite Armor and Special Abilities
 * **Netherite/Iron**
