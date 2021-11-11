@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.9.0
+Changelog:
+````markdown
++ ✨ Added some advancements
++ ✨ Moved the tooltips to an API for add-on developers
++ ⚡ Improved config comments
++ ⚡ General code improvements
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.17.1": 3522573
+"1.16.3 / 1.16.4 / 1.16.5": 3522572
+````
+
+***
+
 #### Advanced Netherite 1.8.2
 Changelog:
 ````markdown
