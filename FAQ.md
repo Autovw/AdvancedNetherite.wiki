@@ -10,7 +10,7 @@ _I'm always up for discussion, feel free to join my Discord Server (bottom of th
 
 **Can you add Fabric support?**
 
-_No, my mods are Forge only and I have no plans on bringing it to Fabric. Even if someone else would do it for me I wouldn't be able to maintain it, so nope._
+_There already is a [Fabric version](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite-fabric)._
 
 **Can I submit translations?**
 
