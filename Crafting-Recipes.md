@@ -1,6 +1,6 @@
-Updated as of version 1.9.0
+Updated as of version [Forge] 1.9.0
 
-Crafting recipes for older versions (1.0.0 - 1.3.0) can be viewed [here!](https://github.com/Autovw/BurgerMod/wiki/Classic-Crafting-Recipes)
+Crafting recipes for older versions ([Forge] 1.0.0 - 1.3.0) can be viewed [here!](https://github.com/Autovw/BurgerMod/wiki/Classic-Crafting-Recipes)
 
 It is possible to change the recipes using datapacks.
 
@@ -10,7 +10,7 @@ It is possible to change the recipes using datapacks.
 <img src="https://i.postimg.cc/cC4PF83P/netherite-emerald-from-gold.png" width="300" />
 <img src="https://i.postimg.cc/JnQ93Qsb/netherite-diamond-from-emerald.png" width="300" />
 
-*The ingot recipes are shapeless as of version 1.7.0*
+*The ingot recipes are shapeless as of version [Forge] 1.7.0*
 
 ### Blocks
 <img src="https://i.postimg.cc/rwQcGW63/netherite-iron-block.png" width="300" />
@@ -77,4 +77,4 @@ It is possible to change the recipes using datapacks.
 #### Misc
 <img src="https://media.giphy.com/media/DtWM6sEy0rG2Eu87g2/giphy.gif" width="300" />
 
-_Vanilla lodestones accept ingots from Advanced Netherite as of version 1.5.0_
+_Vanilla lodestones accept ingots from Advanced Netherite as of version [Forge] 1.5.0_
