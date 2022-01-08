@@ -1,6 +1,6 @@
 ### Developing with Advanced Netherite
 
-**A complete guide for developers is still under construction!**
+**OUTDATED! A new guide is coming soon!**
 
 This is a short guide for mod developers.
 For example: If you want to test compatibility, create an add-on etc.
