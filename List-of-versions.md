@@ -2,6 +2,27 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.10.0
+Changelog:
+````markdown
++ ✨ Client-side option to enable matching durability bars
++ ✨ Complete new system for add-ons
++ ✨ Introduced new datagen system
++ ⚡ Improved add-on support
++ 🇧🇷 Added pt_br translation (Thanks Uncle-Tio)
++ 🇷🇺 Added ru_ru translation (Thanks Slavik.art)
+* 🐛 Fixed advancements unlocking when picking up a random item (1.16.X)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.1": 3598308
+"1.17.1": 3598307
+"1.16.5": 3598306
+````
+
+***
+
 #### Advanced Netherite 1.9.0
 Changelog:
 ````markdown
