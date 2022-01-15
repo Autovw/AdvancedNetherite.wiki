@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/MpBjGHn2/1920x360-diamond-tools-w-logo.png)
 
-Updated as of version 1.7.0
+Updated as of version **[Forge] 1.10.0**
 
 ### ⚔️ Tiers of Netherite Tools
 * **Netherite/Iron**
@@ -19,6 +19,10 @@ Piglins are attracted to Netherite/Gold items and will put them in their invento
 
 ### ⚒ Repairing
 Every tool can be repaired with the material it's made from. For example: A Netherite/Emerald Pickaxe can be repaired using a Netherite/Emerald Ingot.
+
+### ⌛ Durability bars
+As of version **[Forge] 1.10.0** it is possible to enable matching durability bars client-side.
+This can be enabled in the client [config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
 
 ***
 
