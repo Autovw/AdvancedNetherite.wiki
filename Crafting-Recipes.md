@@ -1,6 +1,6 @@
-Updated as of version [Forge] 1.9.0
+Updated as of version **[Forge] 1.10.0** and **[Fabric] 1.4.0**
 
-Crafting recipes for older versions ([Forge] 1.0.0 - 1.3.0) can be viewed [here!](https://github.com/Autovw/AdvancedNetherite/wiki/Classic-Crafting-Recipes)
+Crafting recipes for older versions (**[Forge] 1.0.0** - **1.3.0**) can be viewed [here!](https://github.com/Autovw/AdvancedNetherite/wiki/Classic-Crafting-Recipes)
 
 It is possible to change the recipes using datapacks.
 
