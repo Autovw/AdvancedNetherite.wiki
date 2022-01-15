@@ -26,8 +26,12 @@ Piglins also behave passive towards players wearing Netherite/Gold and Netherite
 Every armor can be repaired with the material it's made from. For example: A Netherite/Gold Chestplate can be repaired using a Netherite/Gold Ingot.
 
 ### 📜 Tooltips
-As of version 1.5.0 all the perks are displayed on the armor items as a tooltip. When disabling a perk it automatically removes the tooltip on the item.
-As of version 1.6.0 you can also disable all the tooltips client-side if you wish via the [config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+All the perks are displayed on the armor items as a tooltip. When disabling a perk it automatically removes the tooltip on the item.
+As of version **[Forge] 1.6.0** you can also disable all the tooltips client-side if you wish via the [config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+
+### ⌛ Durability bars
+As of version **[Forge] 1.10.0** it is possible to enable matching durability bars client-side.
+This can be enabled in the client [config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
 
 ***
 
