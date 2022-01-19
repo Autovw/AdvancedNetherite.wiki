@@ -16,14 +16,14 @@ Updated as of version **[Forge] 1.10.0**
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
 
 ### 👁 Endermen
-Endermen behave passive towards players wearing Netherite/Emerald and Netherite/Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+Endermen behave passive towards players wearing Netherite-Emerald and Netherite-Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
 
 ### 🐽 Piglins
-Piglins are attracted to Netherite/Gold items and will put them in their inventory after inspecting them.
-Piglins also behave passive towards players wearing Netherite/Gold and Netherite/Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+Piglins are attracted to Netherite-Gold items and will put them in their inventory after inspecting them.
+Piglins also behave passive towards players wearing Netherite-Gold and Netherite-Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
 
 ### ⚒ Repairing
-Every armor can be repaired with the material it's made from. For example: A Netherite/Gold Chestplate can be repaired using a Netherite/Gold Ingot.
+Every armor can be repaired with the material it's made from. For example: A Netherite-Gold Chestplate can be repaired using a Netherite-Gold Ingot.
 
 ### 📜 Tooltips
 All the perks are displayed on the armor items as a tooltip. When disabling a perk it automatically removes the tooltip on the item.
