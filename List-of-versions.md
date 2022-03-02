@@ -2,6 +2,30 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.10.1
+Changelog:
+````markdown
++ ✨ Added a client-side option to enable a search bar in the creative tab
++ 📝 Added ko_kr translation (Thanks 8523761)
++ 🇳🇱 Added nl_nl translation
++ 🇳🇴 Added no_no translation (Thanks Bloodaxe95)
++ 🇹🇷 Added tr_tr translation (Thanks togilterikus)
++ 📦 Improved tool breaking speed
++ 📦 Tool tiers are now registered (1.17+)
++ ⚡ Improved and reformatted code
+* 🐛 Fixed "Pacifies Endermen" perk only applying to the helmet
+* 🐛 Fixed amethyst not dropping additional drops when mined with pickaxes from mod (1.17+)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.1": 3669617
+"1.17.1": 3669616
+"1.16.5": 3669615
+````
+
+***
+
 #### Advanced Netherite 1.10.0
 Changelog:
 ````markdown
