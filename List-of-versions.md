@@ -2,6 +2,22 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.10.2
+Changelog:
+````markdown
+* 🐛 Fixed client event causing the server to crash
+* 🔥 Removed item registry helper method
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.1": 3670770
+"1.17.1": 3670769
+"1.16.5": 3670768
+````
+
+***
+
 #### Advanced Netherite 1.10.1
 Changelog:
 ````markdown
