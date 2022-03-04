@@ -1,22 +1,45 @@
-### Advanced Netherite - Frequently Asked Questions
+## Advanced Netherite - Frequently Asked Questions
 
-**Can you do a backport to [_older-minecraft-version_]?**
+### General questions
 
-_No, Netherite is a 1.16+ feature so that wouldn't even be possible. Also, older versions are no longer supported anyway._
+**Can you do a backport to [_older-minecraft-version_]?** \
+*No, Netherite is a 1.16+ feature so that wouldn't even be possible. Also, older versions are no longer supported anyway.*
 
-**Can you add support for [_other-mod_]?**
+**Can you add support for [_other-mod_]?** \
+*I'm always up for discussion, feel free to join my Discord Server (bottom of the page) and we can have a chat about it.*
 
-_I'm always up for discussion, feel free to join my Discord Server (bottom of the page) and we can have a chat about it._
+**Can you add Fabric support?** \
+*There already is a [Fabric version](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite-fabric) of the mod.*
 
-**Can you add Fabric support?**
+**Can I submit translations?** \
+*Yeah, sure! Create a 'Fork' of the GitHub repository and add your translation to ``src/main/resources/assets/advancednetherite/lang/`` and create a 'Pull Request'.* \
+*It is also possible to send me a [pastebin](https://pastebin.com) or [gist](https://gist.github.com) with the translation.*
 
-_There already is a [Fabric version](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite-fabric) of the mod._
+**Where can I leave suggestions/feature requests?** \
+*I would appreciate if you leave suggestions in my Discord Server (bottom of the page), if it's a more technical suggestion/feature request, create an issue on the GitHub issue tracker using the 'Feature Request' template.*
 
-**Can I submit translations?**
+**May I feature your mod in my CurseForge modpack?** \
+*Yes, of course!*
 
-_Yeah, sure! Create a 'Fork' of the GitHub repository and add your translation to ``src/main/resources/assets/advancednetherite/lang/`` and create a 'Pull Request'._ \
-_It is also possible to send me a [pastebin](https://pastebin.com) or [gist](https://gist.github.com) with the translation._
+**Can I repost your mod somewhere else? I will give you credit!** \
+*Please do not repost mods. Not just mine, just mods in general!* \
+*I will only post my mods on CurseForge and GitHub, any other source will be treated as malicious.* \
+*I wish to have full control over the distribution of my mods in order to guarantee the safety of the end-user(s).*
 
-**Where can I leave suggestions/feature requests?**
+### Gameplay related questions
 
-_I would appreciate if you leave suggestions in my Discord Server (bottom of the page), if it's a more technical suggestion/feature request, create an issue on the GitHub issue tracker using the 'Feature Request' template._
+**How do I craft [_insert item from mod_]?** 
+* Option 1: [check this page on the wiki](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes).
+* Option 2: [install Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei).
+
+**Is it possible to disable one of the armor perks?** \
+*Forge: Yes, this can be done in the ``common`` configuration.* \
+*Fabric: No.*
+
+**Is it possible to change the item properties?** \
+*Not by default. This is a planned feature, however.*
+
+**Huh?! Why is Netherite-Diamond better than Netherite-Emerald?** \
+*Diamond ore may be more common than Emerald ore, but there are other ways to create infinite sources of emeralds making them more common.* \
+*Think about: trading, raids, looting chests, etc.* \
+*No, I'm not going to change this because you don't like doing any of the above.*
