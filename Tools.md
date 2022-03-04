@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/MpBjGHn2/1920x360-diamond-tools-w-logo.png)
 
-Updated as of version **[Forge] 1.10.0**
+Updated as of version **[Forge] 1.10.2**
 
 ### ⚔️ Tiers of Netherite Tools
 * **Netherite-Iron**
@@ -30,17 +30,17 @@ Generic tier properties: _Vanilla vs Advanced Netherite_
 
 _Properties in this list are shared by all tools using specified tier._
 
-| Tier    |[Durability](https://minecraft.fandom.com/wiki/Tool#Item_durability)|Breaking speed*|[Enchantability](https://minecraft.fandom.com/wiki/Tool#Item_enchantability)|
-|---------|------------|--|--|
-|Iron     |250         |6 |14|
-|Gold     |32          |12|22|
-|Diamond  |1561        |8 |10|
-|Netherite|2031        |9 |15|
-| |
-|Netherite-Iron   |2281|9 |15|
-|Netherite-Gold   |2313|11|25|
-|Netherite-Emerald|2651|12|20|
-|Netherite-Diamond|3092|14|15|
+| Tier              | [Durability](https://minecraft.fandom.com/wiki/Tool#Item_durability) | Breaking speed* | [Enchantability](https://minecraft.fandom.com/wiki/Tool#Item_enchantability) |
+|-------------------|----------------------------------------------------------------------|-----------------|------------------------------------------------------------------------------|
+| Iron              | 250                                                                  | 6               | 14                                                                           |
+| Gold              | 32                                                                   | 12              | 22                                                                           |
+| Diamond           | 1561                                                                 | 8               | 10                                                                           |
+| Netherite         | 2031                                                                 | 9               | 15                                                                           |
+|                   |
+| Netherite-Iron    | 2281                                                                 | 11              | 15                                                                           |
+| Netherite-Gold    | 2313                                                                 | 13              | 25                                                                           |
+| Netherite-Emerald | 2651                                                                 | 15              | 20                                                                           |
+| Netherite-Diamond | 3092                                                                 | 17              | 15                                                                           |
 
 ``* Breaking speed without enchantments!``
 
