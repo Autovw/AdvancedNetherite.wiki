@@ -2,6 +2,23 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.10.3
+Changelog:
+````markdown
++ ⬆️ Updated to Minecraft 1.18.2
+
+⚠️ This is a beta release, please report issues to the issue tracker!
+
+This version requires Forge 1.18.2 - 40.0.2 or higher!!!
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3671929
+````
+
+***
+
 #### Advanced Netherite 1.10.2
 Changelog:
 ````markdown
