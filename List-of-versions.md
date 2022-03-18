@@ -2,6 +2,20 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.10.4
+Changelog:
+````markdown
++ ✨ Moved advancements to a data generator
++ ⚡ Code improvements
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3697652
+````
+
+***
+
 #### Advanced Netherite 1.10.3
 Changelog:
 ````markdown
