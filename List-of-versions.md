@@ -2,6 +2,21 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.10.5
+Changelog:
+````markdown
++ ⚡ Move pacify enderman perk to new EnderManAngerEvent
++ 📦 Set minimum Forge version to 40.0.43
+* 🔥 Removed AT for RecipeProvider#has
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3740522
+````
+
+***
+
 #### Advanced Netherite 1.10.4
 Changelog:
 ````markdown
