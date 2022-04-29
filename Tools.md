@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/MpBjGHn2/1920x360-diamond-tools-w-logo.png)
 
-Updated as of version **[Forge] 1.10.2**
+Updated as of version **[Forge] 1.11.0**
 
 ### ⚔️ Tiers of Netherite Tools
 * **Netherite-Iron**
@@ -23,6 +23,44 @@ Every tool can be repaired with the material it's made from. For example: A Neth
 ### ⌛ Durability bars
 As of version **[Forge] 1.10.0** it is possible to enable matching durability bars client-side.
 This can be enabled in the client [config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+
+### ⛏️ Additional ore drops
+Pickaxes have a special perk by default: chance on a bonus ore drop! \
+The chances and drops can be modified using a datapack. It is also possible to completely disable this perk in the config.
+
+**1.18.2 and above:**
+
+| Pickaxe           | Ore type*       | Drop        | Chances | Min. drops | Max. drops |
+|-------------------|-----------------|-------------|---------|------------|------------|
+| Netherite-Iron    | Iron Ore        | Raw Iron    | 20%     | 1          | 1          |
+| Netherite-Gold    | Gold Ore        | Raw Gold    | 30%     | 1          | 1          |
+| Netherite-Gold    | Nether Gold Ore | Gold Nugget | 60%     | 1          | 3          |
+| Netherite-Emerald | Emerald Ore     | Emerald     | 40%     | 1          | 1          |
+| Netherite-Diamond | Diamond Ore     | Diamond     | 25%     | 1          | 1          |
+
+``* includes deepslate variants!``
+
+**1.16.5:**
+
+| Pickaxe           | Ore type        | Drop        | Chances | Min. drops | Max. drops |
+|-------------------|-----------------|-------------|---------|------------|------------|
+| Netherite-Iron    | Iron Ore        | Iron Nugget | 20%     | 1          | 4          |
+| Netherite-Gold    | Gold Ore        | Gold Nugget | 30%     | 1          | 3          |
+| Netherite-Gold    | Nether Gold Ore | Gold Nugget | 60%     | 1          | 3          |
+| Netherite-Emerald | Emerald Ore     | Emerald     | 40%     | 1          | 1          |
+| Netherite-Diamond | Diamond Ore     | Diamond     | 25%     | 1          | 1          |
+
+### ⚔️ Additional mob drops
+Swords have a special perk by default: chance on a bonus mob drop! \
+The chances and drops can be modified ising a datapack. It is also possible to completely disable this perk in the condig.
+
+| Weapons                                           | Entity type      | Drop             | Chances | Min. drops | Max. drops |
+|---------------------------------------------------|------------------|------------------|---------|------------|------------|
+| Netherite-Iron Sword                              | Phantom          | Phantom Membrane | 50%     | 0          | 2          |
+| Netherite-Gold Sword & Netherite-Diamond Sword    | Piglin           | Gold Ingot       | 15%     | 1          | 1          |
+| Netherite-Gold Sword & Netherite-Diamond Sword    | Zombified Piglin | Gold Nugget      | 50%     | 0          | 3          |
+| Netherite-Emerald Sword & Netherite-Diamond Sword | Enderman         | Ender Pearl      | 30%     | 0          | 1          |
+
 
 ***
 
