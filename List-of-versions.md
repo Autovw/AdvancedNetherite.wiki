@@ -2,6 +2,32 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.11.0
+Changelog:
+````markdown
++ ✨ Netherite-Iron armor now pacifies Phantoms
++ ✨ Additional ore drops for pickaxes
++ ✨ Additional mob drops for swords
++ ✨ Config options to disable additional drops
++ ✨ New advancement for obtaining Netherite-Iron armor
++ ✨ Expanded the tag system with new tags
++ ✨ Optional support for Detail Armor Bar mod
++ ✨ Annotation for marking code internal (API)
++ 🇲🇽 Added es_mx translation (Thanks Blaszs)
++ 🎨 Improved legging textures
++ ⚡ Overhaul of the armor perks config
++ ⚡ Updated translations with new keys, need translators!
+* 🇳🇱 Updated nl_nl translation
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3772642
+"1.16.5": 3772641
+````
+
+***
+
 #### Advanced Netherite 1.10.5
 Changelog:
 ````markdown
