@@ -1,26 +1,30 @@
 ![Banner](https://i.postimg.cc/63RfZkWx/Advanced-Netherite-Armors.png)
 
-Updated as of version **[Forge] 1.10.0**
+Updated as of version **[Forge] 1.11.0**
 
 ### ⚔️ Tiers of Netherite Armor and Special Abilities
 * **Netherite-Iron**
+  * Phantoms will behave passive towards players wearing Netherite-Iron armor
 * **Netherite-Gold**
-  * Piglins will behave passive towards players wearing Netherite/Gold.
+  * Piglins will behave passive towards players wearing Netherite-Gold armor
 * **Netherite-Emerald**
-  * Endermen will behave passive towards players wearing Netherite/Emerald.
+  * Endermen will behave passive towards players wearing Netherite-Emerald armor
 * **Netherite-Diamond**
-  * Piglins will behave passive towards players wearing Netherite/Diamond.
-  * Endermen will behave passive towards players wearing Netherite/Diamond.
+  * Piglins will behave passive towards players wearing Netherite-Diamond armor
+  * Endermen will behave passive towards players wearing Netherite-Diamond armor
 
 ### 🔨 Crafting recipes
 For crafting recipes see: [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
 
 ### 👁 Endermen
-Endermen behave passive towards players wearing Netherite-Emerald and Netherite-Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+Endermen behave passive towards players wearing Netherite-Emerald or Netherite-Diamond armor by default.
+
+### 🦇 Phantoms
+Phantoms behave passive towards players wearing Netherite-Iron armor by default.
 
 ### 🐽 Piglins
 Piglins are attracted to Netherite-Gold items and will put them in their inventory after inspecting them.
-Piglins also behave passive towards players wearing Netherite-Gold and Netherite-Diamond Armor, which can be turned off in the [Config](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration).
+Piglins also behave passive towards players wearing Netherite-Gold or Netherite-Diamond armor by default.
 
 ### ⚒ Repairing
 Every armor can be repaired with the material it's made from. For example: A Netherite-Gold Chestplate can be repaired using a Netherite-Gold Ingot.
