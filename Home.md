@@ -1,8 +1,9 @@
-[![Banner](https://i.postimg.cc/9QSbwK7q/Advanced-Netherite-Banner.png)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
+[![Banner](https://i.postimg.cc/bv5LdRY8/Advanced-Netherite-Banner-V11.png)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
 # Welcome to the official Advanced Netherite Wiki!
 
 ### 📖 About
-*Advanced Netherite is a developer and vanilla friendly, open-source mod that adds in more tiers of Netherite! The goal of the mod is to extend the vanilla Minecraft experience by adding more goals to achieve.*
+**Advanced Netherite** is a configurable, vanilla friendly, open-source mod that adds in more tiers of Netherite!
+The goal of the mod is to extend the vanilla Minecraft experience by adding more goals to achieve.
 
 Read everything you need to know about the Advanced Netherite mod here!
 
@@ -27,6 +28,8 @@ Select pages in the sidebar of the Wiki.
 
 ![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
 #### Supported mods
+[Detail Armor Bar [Forge] (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar-forge)
+
 [Catalogue by MrCrayfish (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/catalogue)
 
 [Configured by MrCrayfish (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/configured)
