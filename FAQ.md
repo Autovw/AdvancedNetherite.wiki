@@ -3,7 +3,7 @@
 ### General questions
 
 **Can you do a backport to [_older-minecraft-version_]?** \
-*No, Netherite is a 1.16+ feature so that wouldn't even be possible. Also, older versions are no longer supported anyway.*
+*Netherite is a 1.16+ feature, and I will only develop for versions still supported by the mod loader.*
 
 **Can you add support for [_other-mod_]?** \
 *I'm always up for discussion, feel free to join my Discord Server (bottom of the page) and we can have a chat about it.*
@@ -34,7 +34,7 @@
 
 **Is it possible to disable one of the armor perks?** \
 *Forge: Yes, this can be done in the ``common`` configuration.* \
-*Fabric: No.*
+*Fabric: As of version 1.5.0, this is possible through item tags. [See documentation.](https://github.com/Autovw/AdvancedNetheriteFabric/wiki/Configure-armor-perks)*
 
 **Is it possible to change the item properties?** \
 *Not by default. This is a planned feature, however.*
