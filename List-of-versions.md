@@ -2,6 +2,20 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.11.1
+Changelog:
+````markdown
+* ⚡ Increase max-amount of additional Raw Iron dropping
+* 🐛 Fixed potential crash with other mods trying to modify loot
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3780624
+````
+
+***
+
 #### Advanced Netherite 1.11.0
 Changelog:
 ````markdown

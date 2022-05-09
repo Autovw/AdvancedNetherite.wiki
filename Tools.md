@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/MpBjGHn2/1920x360-diamond-tools-w-logo.png)
 
-Updated as of version **[Forge] 1.11.0**
+Updated as of version **[Forge] 1.11.1**
 
 ### ⚔️ Tiers of Netherite Tools
 * **Netherite-Iron**
@@ -32,7 +32,7 @@ The chances and drops can be modified using a datapack. It is also possible to c
 
 | Pickaxe           | Ore type*       | Drop        | Chances | Min. drops | Max. drops |
 |-------------------|-----------------|-------------|---------|------------|------------|
-| Netherite-Iron    | Iron Ore        | Raw Iron    | 20%     | 1          | 1          |
+| Netherite-Iron    | Iron Ore        | Raw Iron    | 20%     | 1          | 2          |
 | Netherite-Gold    | Gold Ore        | Raw Gold    | 30%     | 1          | 1          |
 | Netherite-Gold    | Nether Gold Ore | Gold Nugget | 60%     | 1          | 3          |
 | Netherite-Emerald | Emerald Ore     | Emerald     | 40%     | 1          | 1          |
