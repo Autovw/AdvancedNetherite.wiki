@@ -61,7 +61,7 @@ The CurseMaven method. Use the Jitpack.io method if you are creating an add-on.
 
 First, we will need to add some code to the ``build.gradle``:
 ```groovy
-/* This block should be above the dependencies {} block (as soon below) */
+/* This block should be above the dependencies {} block (as seen below) */
 repositories {
     maven {
         url = "https://www.cursemaven.com"
@@ -69,7 +69,7 @@ repositories {
 }
 
 // <file_id>
-// 1.11.0-1.18.2: 3772642
+// 1.11.1-1.18.2: 3780624
 // 1.10.2-1.18.1: 3670770
 // 1.10.2-1.17.1: 3670769
 // 1.11.0-1.16.5: 3772641
@@ -93,7 +93,7 @@ When creating an add-on for _Advanced Netherite_ you will also need to add some 
 [[dependencies.your_mod_id]]
     modId="advancednetherite"
     mandatory=true #or false if this mod is not required on the user end.
-    versionRange="[1.10.0,)"
+    versionRange="[1.10.2,)"
     ordering="NONE"
     side="BOTH"
 ```
@@ -108,12 +108,13 @@ The development of an add-on will be similar to that of making a standalone mod,
 **Do's and Dont's**
 * Try to avoid using classes from ``com.autovw.advancednetherite.content.*`` as they are meant for internal usage, feel free to use them as an example, however. 
 Instead it is recommended to use/extend the classes from ``com.autovw.advancednetherite.common.*`` instead.
-* You can create a simple translatable tooltip using the ``Tooltips`` class, located inside the ``api`` package.
+* You can create a simple translatable tooltip using the ``Tooltips`` class, located inside the ``api`` package. **Deprecated in 1.12.0, replaced by ``TooltipBuilder``**
 * **Creating new tools and/or armor?** It is recommended to create your own ``enum`` containing the tiers/materials instead of using the internal ones from Advanced Netherite.
 * **Use data generators!** You don't need to write item models, blockstates, recipes etc. yourself, you can just use a data generator which does that for you!
 Take a look at the classes inside ``com.autovw.advancednetherite.datagen.*`` for examples/providers!
-* Extending classes from the ``common`` package? Avoid overriding methods marked as internal, instead use the alternative linked in the javadoc.
+* Extending classes from the ``common`` package? Avoid overriding methods marked as ``@Internal``, instead use the alternative linked in the javadoc.
 This way you'll still keep compatibility with special, configurable, features from Advanced Netherite.
+* Want to add perks from the mod to armor without extending one of the classes provided by the mod? Implement ``IAdvancedHooks``. (v1.12.0 and above)
 
 Read the code/javadocs for more documentation!
 
