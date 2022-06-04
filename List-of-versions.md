@@ -2,6 +2,57 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.12.3
+Changelog:
+````markdown
++ ⚡ Move client code to the ClientHandler to prevent crashes on dedicated server
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3817067
+"1.16.5": 3817066
+````
+
+***
+
+#### Advanced Netherite 1.12.1
+Changelog:
+````markdown
+* 🐛 Fix dedicated server crash caused by ConfigScreen
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3816895
+"1.16.5": 3816894
+````
+
+***
+
+#### Advanced Netherite 1.12.0
+Changelog:
+````markdown
++ ✨ Added additional crop drops for hoe items
++ ✨ Added advancement for obtaining Netherite-Iron Ingot
++ ✨ Added config instructions screen for when Configured is not present
++ ✨ New iteration of the tooltips API
++ ✨ Added interface with hooks for possible add-ons
++ ⚡ Updated lang files with keys
++ ⚡ Exclude datagen cache from jar file
++ ⚡ Internal code clean-up
+* 🐛 Fix typo in config key
+* 📝 Add simplified chinese localization (thanks EndsM)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3815876
+"1.16.5": 3815875
+````
+
+***
+
 #### Advanced Netherite 1.11.1
 Changelog:
 ````markdown
