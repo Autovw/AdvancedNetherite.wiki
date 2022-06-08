@@ -2,6 +2,22 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.13.0
+Changelog:
+````markdown
++ ⬆️ Updated to Minecraft 1.19
++ 🔨 Internal refactors and changes
++ 🔥 Removed deprecated Tooltips API
+* 🐛 Fix wrong tooltips on swords
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3822299
+````
+
+***
+
 #### Advanced Netherite 1.12.3
 Changelog:
 ````markdown
