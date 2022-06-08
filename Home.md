@@ -24,6 +24,7 @@ Select pages in the sidebar of the Wiki.
 ### 💾 Official download sources:
 ##### These are te only official download sources, do _not_ trust any other download sources.
 * #### [Download the mod on CurseForge!](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
+* #### [Download the mod on Modrinth!](https://modrinth.com/mod/advanced-netherite)
 * #### [Download the mod on GitHub!](https://github.com/Autovw/AdvancedNetherite/releases)
 
 ![Break](https://i.postimg.cc/FKmD9Nbm/advancednetheritebreak.png)
