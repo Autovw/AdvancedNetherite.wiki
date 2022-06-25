@@ -2,6 +2,33 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.13.2
+Changelog:
+````markdown
+* 🐛 Fixed loot modifiers always generating one additional item
+* Update zh_cn.json (Thanks EndsM)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3847279
+````
+
+***
+
+#### Advanced Netherite 1.13.1
+Changelog:
+````markdown
++ ⚡ Re-add Detail Armor Bar support
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3824495
+````
+
+***
+
 #### Advanced Netherite 1.13.0
 Changelog:
 ````markdown
