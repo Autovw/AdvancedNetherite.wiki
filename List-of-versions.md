@@ -2,6 +2,21 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.13.3
+Changelog:
+````markdown
+* 🐛 Fixed armor perk config options not working
+* 📝 Added uk_ua translation (Thanks Sushomeister)
+* 📝 Updated ko_kr translation (Thanks gyular)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3862556
+````
+
+***
+
 #### Advanced Netherite 1.13.2
 Changelog:
 ````markdown
