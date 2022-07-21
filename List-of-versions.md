@@ -2,6 +2,32 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.13.5
+Changelog:
+````markdown
+* 🐛 Fixed crashes on Forge 41.0.79 and above
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3871663
+````
+
+***
+
+#### Advanced Netherite 1.13.4
+Changelog:
+````markdown
+* 🐛 Fixed crashes on Forge 41.0.79 and above
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19": 3870772
+````
+
+***
+
 #### Advanced Netherite 1.13.3
 Changelog:
 ````markdown
@@ -56,6 +82,24 @@ Changelog:
 Available Minecraft versions + file-id:
 ````json
 "1.19": 3822299
+````
+
+***
+
+#### Advanced Netherite 1.12.4
+Changelog:
+````markdown
+* 📝 Added uk_ua translation (Thanks Sushomeister)
+* 📝 Updated ko_kr translation (Thanks gyular)
+* 📝 Update zh_cn.json (Thanks EndsM)
+* 🐛 Fix (possible) pack format issues (1.18.2)
+* 🐛 Fix Upgrades! advancement triggering at the wrong time (1.16.5)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.18.2": 3890173
+"1.16.5": 3890172
 ````
 
 ***
