@@ -5,7 +5,7 @@ _Listed from the newest version to the oldest version_
 #### Advanced Netherite 1.13.5
 Changelog:
 ````markdown
-* 🐛 Fixed crashes on Forge 41.0.79 and above
+* 🐛 Fixed crashes on Forge 41.0.94
 ````
 
 Available Minecraft versions + file-id:
