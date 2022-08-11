@@ -1,15 +1,15 @@
 Getting started
-* [Home](https://github.com/Autovw/AdvancedNetherite/wiki)
-* [Installation](https://github.com/Autovw/AdvancedNetherite/wiki/Installation)
-* [FAQ](https://github.com/Autovw/AdvancedNetherite/wiki/FAQ)
+* [Home](./Home)
+* [Installation](./Installation)
+* [FAQ](./FAQ)
 
 Everything you need to know
-* [Crafting Recipes](https://github.com/Autovw/AdvancedNetherite/wiki/Crafting-Recipes)
-* [Armors](https://github.com/Autovw/AdvancedNetherite/wiki/Armors)
-* [Tools](https://github.com/Autovw/AdvancedNetherite/wiki/Tools)
+* [Crafting Recipes](./Crafting-Recipes)
+* [Armors](./Armors)
+* [Tools](./Tools)
 
 Development/Technical stuff
-* [Configuration](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration)
-* [Developing](https://github.com/Autovw/AdvancedNetherite/wiki/Developing)
+* [Configuration](./Configuration)
+* [Developing](./Developing)
   * [List of versions](./List-of-versions)
 
