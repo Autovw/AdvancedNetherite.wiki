@@ -5,12 +5,14 @@ _Listed from the newest version to the oldest version_
 #### Advanced Netherite 1.13.5
 Changelog:
 ````markdown
++ ⬆️ Updated to Minecraft 1.19.2 (1.19.2)
 + ⬆️ Updated to Minecraft 1.19.1 (1.19.1)
 * 🐛 Fixed crashes on Forge 41.0.94 (1.19)
 ````
 
 Available Minecraft versions + file-id:
 ````json
+"1.19.2": 3920764
 "1.19.1": 3903518
 "1.19": 3871663
 ````
