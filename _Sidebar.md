@@ -11,4 +11,5 @@ Everything you need to know
 Development/Technical stuff
 * [Configuration](https://github.com/Autovw/AdvancedNetherite/wiki/Configuration)
 * [Developing](https://github.com/Autovw/AdvancedNetherite/wiki/Developing)
-  * [List of versions](https://github.com/Autovw/AdvancedNetherite/wiki/List-of-versions)
+  * [List of versions](./List-of-versions)
+
