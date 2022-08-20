@@ -2,6 +2,19 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.13.6
+Changelog:
+````markdown
++ 📦 Updated logo (Thanks LizterZapZap)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.2": 3941917
+````
+
+***
+
 #### Advanced Netherite 1.13.5
 Changelog:
 ````markdown
