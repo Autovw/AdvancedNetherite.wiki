@@ -2,6 +2,20 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.13.7
+Changelog:
+````markdown
++ ✨ Added armor and tools to new Forge tags
+* 🐛 Fixed in-game version being slightly outdated
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.2": 3963958
+````
+
+***
+
 #### Advanced Netherite 1.13.6
 Changelog:
 ````markdown
