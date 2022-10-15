@@ -1,6 +1,6 @@
 ![Banner](https://i.postimg.cc/MpBjGHn2/1920x360-diamond-tools-w-logo.png)
 
-Updated as of version **[Forge] 1.11.1**
+Updated as of version **[Forge] 1.14.0**
 
 ### ⚔️ Tiers of Netherite Tools
 * **Netherite-Iron**
@@ -26,7 +26,7 @@ This can be enabled in the client [config](https://github.com/Autovw/AdvancedNet
 
 ### ⛏️ Additional ore drops
 Pickaxes have a special perk by default: chance on a bonus ore drop! \
-The chances and drops can be modified using a datapack. It is also possible to completely disable this perk in the config.
+The chances and drops can be modified using a datapack (< 1.18.2) or config (> 1.19.2). It is also possible to completely disable this perk in the config.
 
 **1.18.2 and above:**
 
@@ -75,12 +75,13 @@ _Properties in this list are shared by all tools using specified tier._
 | Diamond           | 1561                                                                 | 8               | 10                                                                           |
 | Netherite         | 2031                                                                 | 9               | 15                                                                           |
 |                   |
-| Netherite-Iron    | 2281                                                                 | 11              | 15                                                                           |
-| Netherite-Gold    | 2313                                                                 | 13              | 25                                                                           |
-| Netherite-Emerald | 2651                                                                 | 15              | 20                                                                           |
-| Netherite-Diamond | 3092                                                                 | 17              | 15                                                                           |
+| Netherite-Iron    | 2281                                                                 | 12              | 15                                                                           |
+| Netherite-Gold    | 2313                                                                 | 20              | 25                                                                           |
+| Netherite-Emerald | 2651                                                                 | 29              | 20                                                                           |
+| Netherite-Diamond | 3092                                                                 | 39              | 15                                                                           |
 
-``* Breaking speed without enchantments!``
+> ``*`` Breaking speed without enchantments!
+> Breaking speed is configurable per tier through the server config (requires Advanced Netherite 1.14.0 or above)
 
 Advanced list of Tools:
 

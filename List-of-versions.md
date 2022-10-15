@@ -2,6 +2,25 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.0
+Changelog:
+````markdown
+* ✨ Allow modifying additional drop chances through server config (1.19.2)
+* ✨ Allow changing tool breaking speed through server config
+* ⚡ Further increased default tool breaking speed
+* ⚡ Update to new LivingChangeTargetEvent
+* 📦 Minimum Forge version is 43.1.8 (1.19.2) or 40.1.84 (1.18.2)
+* 📦 Updated logo (1.18.2)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.2": 4029631
+"1.18.2": 4029630
+````
+
+***
+
 #### Advanced Netherite 1.13.7
 Changelog:
 ````markdown
