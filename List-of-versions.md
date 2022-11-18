@@ -2,6 +2,20 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.1
+Changelog:
+````markdown
+* 🐛 Fixed tools breaking all blocks at max speed
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.2": 4056145
+"1.18.2": 4056144
+````
+
+***
+
 #### Advanced Netherite 1.14.0
 Changelog:
 ````markdown
