@@ -2,6 +2,21 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.2
+Changelog:
+````markdown
+* 🐛 Fix Phantoms not attacking the player when hurt by player
+* 🐛 Fix Enderman anger checks running when player is in creative mode
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.2": 4094970
+"1.18.2": 4094969
+````
+
+***
+
 #### Advanced Netherite 1.14.1
 Changelog:
 ````markdown
