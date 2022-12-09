@@ -2,6 +2,22 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.3
+Changelog:
+````markdown
+* ⬆️ Updated to Minecraft 1.19.3
+* 🔥 Removed option to enable search bar in creative tab due to changes in Minecraft
+* 🔥 Temporarily removed Detail Armor Bar support until mod is updated
+* ⚡ Deprecated internal unused code
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.3": 4153743
+````
+
+***
+
 #### Advanced Netherite 1.14.2
 Changelog:
 ````markdown
