@@ -2,6 +2,22 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.4
+Changelog:
+````markdown
+* 📦 Bump resource pack format
+* 🐛 Fix data generator not working
+* ⚡ Netherite Blocks are now found under "building blocks" in the recipe book
+* ⚡ Improve internal handling of tooltip builder
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.3": 4160210
+````
+
+***
+
 #### Advanced Netherite 1.14.3
 Changelog:
 ````markdown
