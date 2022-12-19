@@ -2,6 +2,19 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.5
+Changelog:
+````markdown
+* 🐛 Fix data generator being broken on Forge 44.0.36+
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.3": 4213099
+````
+
+***
+
 #### Advanced Netherite 1.14.4
 Changelog:
 ````markdown
