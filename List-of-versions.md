@@ -2,6 +2,22 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.6
+Changelog:
+````markdown
+* 🐛 Fix destroy speed on tools not calculating additional bonuses
+* ⚡ Improve internal handling of tooltip builder (1.19.2)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.3": 4219696
+"1.19.2": 4219695
+"1.18.2": 4219694
+````
+
+***
+
 #### Advanced Netherite 1.14.5
 Changelog:
 ````markdown
