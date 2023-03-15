@@ -2,6 +2,25 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 1.14.7
+Changelog:
+````markdown
+* ⬆️ Updated mod to Minecraft 1.19.4
+* ⚡ Improve applying of custom durability bar colors
+* 🐛 Fix custom durability bar color not applying to armor
+* 📝 Complete translation into Spanish (Thanks Bksp)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.4": 4438385
+"1.19.3": 4438334
+"1.19.2": 4438333
+"1.18.2": 4438332
+````
+
+***
+
 #### Advanced Netherite 1.14.6
 Changelog:
 ````markdown
