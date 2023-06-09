@@ -2,6 +2,50 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 2.0.1
+Changelog:
+````markdown
+* ⬆️ Update mod to Minecraft 1.20
+* 🐛 Fix additional entity drops not working (Fabric)
+* 🐛 Fix config screen component being translatable by accident (Forge)
+* ⚡ Mark creative tab class final (Forge)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.20-forge": 4575452
+"1.20-fabric": 4575453
+"1.19.4-forge": 4575383
+"1.19.4-fabric": 4575384
+````
+
+***
+
+#### Advanced Netherite 2.0.0
+Changelog:
+````markdown
+✨ Feature parity between Forge and Fabric
+✨ New advancement for obtaining Netherite-Diamond Block
+🎨 New and improved armor, block, and ingot textures (Thanks LizterZapZap)
+⚡ Tooltips for armor perks are now also hidden unless shift key is pressed
+⚡ Netherite-Diamond armor now pacifies phantoms by default
+🇧🇷 Updated pt_br translation (Thanks Uncle-Tio)
+🇳🇱 Updated nl_nl translation
+
+Planned features:
+- Configuration files for Fabric
+- Support for new smithing system
+- Item properties modification
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.19.4-forge": 4572336
+"1.19.4-fabric": 4572337
+````
+
+***
+
 #### Advanced Netherite 1.14.7
 Changelog:
 ````markdown
