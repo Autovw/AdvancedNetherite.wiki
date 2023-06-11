@@ -2,6 +2,24 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 2.0.2
+Changelog:
+````markdown
+* 🐛 Fix crash related to pacify piglin perk (Fabric)
+* 🐛 Fix mod integration support check (Fabric)
+* ⚡ Make loot modifiers use the config helper instead (Forge)
+````
+
+Available Minecraft versions + file-id:
+````json
+"1.20-forge": 4580328
+"1.20-fabric": 4580329
+"1.19.4-forge": 4580326
+"1.19.4-fabric": 4580327
+````
+
+***
+
 #### Advanced Netherite 2.0.1
 Changelog:
 ````markdown
