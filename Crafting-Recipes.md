@@ -19,6 +19,7 @@ It is possible to change the recipes using datapacks.
 <img src="https://i.postimg.cc/CK50c1S1/netherite-diamond-block.png" width="300" />
 
 ### Tools
+> **Important note:** in **Minecraft 1.20 and higher** the smithing table upgrade recipes also require a [Netherite Upgrade Smithing Template](https://minecraft.fandom.com/wiki/Smithing_Template)!
 #### Axes
 <img src="https://i.postimg.cc/3Jt3gG5V/smithing-netherite-iron-axe-from-vanilla.png" width="300" />
 <img src="https://i.postimg.cc/vZNqsNVq/smithing-netherite-gold-axe-from-iron.png" width="300" />
@@ -50,6 +51,7 @@ It is possible to change the recipes using datapacks.
 <img src="https://i.postimg.cc/HnYj33BH/smithing-netherite-diamond-sword-from-emerald.png" width="300" />
 
 ### Armors
+> **Important note:** in **Minecraft 1.20 and higher** the smithing table upgrade recipes also require a [Netherite Upgrade Smithing Template](https://minecraft.fandom.com/wiki/Smithing_Template)!
 #### Helmets
 <img src="https://i.postimg.cc/PxSkdHTM/smithing-netherite-iron-helmet-from-vanilla.png" width="300" />
 <img src="https://i.postimg.cc/DwNc445B/smithing-netherite-gold-helmet-from-iron.png" width="300" />
