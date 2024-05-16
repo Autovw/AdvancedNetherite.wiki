@@ -2,6 +2,33 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 2.0.3
+Changelog:
+````markdown
+✨ NeoForge support
+⚡ Add back support for Detail Armor Bar (Fabric)
+🐛 Fix additonal ore drops not checking for silk touch (Fabric)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.20.4": 5187029,
+    "1.20.1": 5187012
+  },
+  "neoforge": {
+    "1.20.4": 5187028
+  },
+  "fabric": {
+    "1.20.4": 5187030,
+    "1.20.1": 5187013
+  }
+}
+````
+
+***
+
 #### Advanced Netherite 2.0.2
 Changelog:
 ````markdown
