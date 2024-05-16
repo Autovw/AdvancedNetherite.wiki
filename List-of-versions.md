@@ -2,6 +2,86 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 2.1.2
+Changelog:
+````markdown
+🐛 Fix not being able to enchant armor
+🇮🇹 Add it_it translation (Thanks cranos96)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.20.6": 5345442
+  },
+  "neoforge": {
+    "1.20.6": 5345441
+  },
+  "fabric": {
+    "1.20.6": 5345443
+  }
+}
+````
+
+***
+
+#### Advanced Netherite 2.1.1
+Changelog:
+````markdown
+✨ Add back support for Forge
+🐛 Fix armor durability being incorrectly applied
+🇯🇵 Add ja_jp translation (Thanks Abbage230)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.20.6": 5329597
+  },
+  "neoforge": {
+    "1.20.6": 5329596
+  },
+  "fabric": {
+    "1.20.6": 5329598
+  }
+}
+````
+
+***
+
+#### Advanced Netherite 2.1.0
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.20.6 (Fabric & NeoForge)
+✨ Add armor trim support
+🐛 Fix pickaxes not dropping additional amethyst shards (Fabric)
+⚡ Add more common tags for improved mod compatibility (Fabric)
+⚡ Various internal changes
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.20.4": 5259250,
+    "1.20.1": 5259246
+  },
+  "neoforge": {
+    "1.20.6": 5309805,
+    "1.20.4": 5259249
+  },
+  "fabric": {
+    "1.20.6": 5309806,
+    "1.20.4": 5259251,
+    "1.20.1": 5259247
+  }
+}
+````
+
+***
+
 #### Advanced Netherite 2.0.3
 Changelog:
 ````markdown
@@ -32,6 +112,10 @@ Available Minecraft versions + file-id:
 #### Advanced Netherite 2.0.2
 Changelog:
 ````markdown
+* ⬆️ Update mod to Minecraft 1.20.4
+* ⬆️ Update mod to Minecraft 1.20.3
+* ⬆️ Update mod to Minecraft 1.20.2
+* ⬆️ Update mod to Minecraft 1.20.1
 * 🐛 Fix crash related to pacify piglin perk (Fabric)
 * 🐛 Fix mod integration support check (Fabric)
 * ⚡ Make loot modifiers use the config helper instead (Forge)
@@ -72,10 +156,16 @@ Changelog:
 
 Available Minecraft versions + file-id:
 ````json
-"1.20-forge": 4575452
-"1.20-fabric": 4575453
-"1.19.4-forge": 4575383
-"1.19.4-fabric": 4575384
+{
+  "forge": {
+    "1.20": 4575452,
+    "1.19.4": 4575383
+  },
+  "fabric": {
+    "1.20": 4575453,
+    "1.19.4": 4575384
+  }
+}
 ````
 
 ***
@@ -99,8 +189,14 @@ Planned features:
 
 Available Minecraft versions + file-id:
 ````json
-"1.19.4-forge": 4572336
-"1.19.4-fabric": 4572337
+{
+  "forge": {
+    "1.19.4": 4572336
+  },
+  "fabric": {
+    "1.19.4": 4572337
+  }
+}
 ````
 
 ***
