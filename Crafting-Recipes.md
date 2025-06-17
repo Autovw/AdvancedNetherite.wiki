@@ -1,6 +1,6 @@
 **Crafting recipes for Advanced Netherite 2.0 and above (Minecraft 1.19.4 and above)**
 
-> **Note:** Crafting recipes for Advanced Netherite 1.0 (Minecraft 1.16.5 - 1.19.4) [can be viewed here!](Crafting-recipes-v1.md)
+> **Note:** Crafting recipes for Advanced Netherite 1.0 (Minecraft 1.16.5 - 1.19.4) [can be viewed here!](Crafting-recipes-v1)
 
 ***
 
