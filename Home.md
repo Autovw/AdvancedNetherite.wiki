@@ -43,4 +43,6 @@ Select pages in the sidebar of the Wiki.
 * [CurseForge | Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei)
 * [Modrinth | Just Enough Items](https://modrinth.com/mod/jei)
 
+***
+
 > This page was last updated on 17 Jun 2025. The latest version as of writing is **2.3.0**.
