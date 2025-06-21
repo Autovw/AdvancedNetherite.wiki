@@ -2,6 +2,134 @@
 
 _Listed from the newest version to the oldest version_
 
+#### Advanced Netherite 2.1.7
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21.3
+⚡ Add tags for repairing tool/armor material
+🔧 Temporarily remove Forge support due to modloader related issues
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "neoforge": {
+    "1.21.3": 5866313
+  },
+  "fabric": {
+    "1.21.3": 5866314
+  }
+}
+````
+
+***
+
+#### Advanced Netherite 2.1.6
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21.1
+🌎 Create fr_fr.json (Thanks JustArthur)
+🌎 Update ko_kr.json (Thanks smoong951)
+🌎 Update ru_ru.json (Thanks Rem_u)
+🐛 Solve breaking changes in NeoForge 21.0.74
+🐛 Fix typo in config comment
+🐛 Fix it_it translation not working
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.21.1": 5610714,
+    "1.21": 5513202
+  },
+  "neoforge": {
+    "1.21.1": 5610715,
+    "1.21": 5513206
+  },
+  "fabric": {
+    "1.21.1": 5610713,
+    "1.21": 5513203
+  }
+}
+````
+
+***
+
+#### Advanced Netherite 2.1.5
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21
+⚡ Updated tag names to match the new convention
+⚡ Temporarily disable additional ore drops (Fabric)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.21": 5427378
+  },
+  "neoforge": {
+    "1.21": 5427379
+  },
+  "fabric": {
+    "1.21": 5427380
+  }
+}
+````
+
+***
+
+#### Advanced Netherite 2.1.4
+Changelog:
+````markdown
+🐛 Fix some smithing upgrade recipes not working
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.20.6": 5411674
+  },
+  "neoforge": {
+    "1.20.6": 5411673
+  },
+  "fabric": {
+    "1.20.6": 5411675
+  }
+}
+````
+
+***
+
+#### Advanced Netherite 2.1.3
+Changelog:
+````markdown
+🐛 Remove ingots from common tag
+⚡ Internal changes
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "forge": {
+    "1.20.6": 5401038,
+    "1.20.1": 5401035
+  },
+  "neoforge": {
+    "1.20.6": 5401037
+  },
+  "fabric": {
+    "1.20.6": 5401039,
+    "1.20.1": 5401036
+  }
+}
+````
+
+***
+
 #### Advanced Netherite 2.1.2
 Changelog:
 ````markdown
