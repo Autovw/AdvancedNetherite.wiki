@@ -45,4 +45,4 @@ Select pages in the sidebar of the Wiki.
 
 ***
 
-> This page was last updated on 2 Jul 2025. The latest version as of writing is **2.3.0**.
+> This page was last updated on 18 Jul 2025. The latest version as of writing is **2.3.0**.
