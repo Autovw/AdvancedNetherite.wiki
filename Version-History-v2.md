@@ -7,6 +7,7 @@ _Listed from the newest version to the oldest version_
 #### Advanced Netherite 2.3.0
 Changelog:
 ````markdown
+⬆️ Update mod to Minecraft 1.21.8 (NeoForge & Fabric)
 ⬆️ Update mod to Minecraft 1.21.7 (NeoForge & Fabric)
 ⬆️ Update mod to Minecraft 1.21.6 (NeoForge & Fabric)
 ✨ Tools used for additional crop drops are now configurable through item tags
@@ -22,6 +23,7 @@ Available Minecraft versions + file-id:
 ````json
 {
   "neoforge": {
+    "1.21.8": 6784390,
     "1.21.7": 6712674,
     "1.21.6": 6678538,
     "1.21.5": 6660847,
@@ -34,6 +36,7 @@ Available Minecraft versions + file-id:
     "1.21.1": 6660840
   },
   "fabric": {
+    "1.21.8": 6784389,
     "1.21.7": 6712675,
     "1.21.6": 6678537,
     "1.21.5": 6660845,
