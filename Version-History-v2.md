@@ -4,6 +4,40 @@ _Listed from the newest version to the oldest version_
 
 > **Note:** Version History for Advanced Netherite 1.0 (Forge) [can be viewed here!](Version-History-v1)
 
+#### Advanced Netherite 2.3.1
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 1.21.9
+🐛 Fix additional ore drops not properly checking for silk touch (Forge/NeoForge)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "neoforge": {
+    "1.21.9": 7069282,
+    "1.21.8": 7039377,
+    "1.21.5": 7039375,
+    "1.21.4": 7039372,
+    "1.21.1": 7039369
+  },
+  "forge": {
+    "1.21.5": 7039374,
+    "1.21.4": 7039371,
+    "1.21.1": 7039368
+  },
+  "fabric": {
+    "1.21.9": 7069281,
+    "1.21.8": 7039376,
+    "1.21.5": 7039373,
+    "1.21.4": 7039370,
+    "1.21.1": 7039367
+  }
+}
+````
+
+***
+
 #### Advanced Netherite 2.3.0
 Changelog:
 ````markdown
