@@ -4,10 +4,55 @@ _Listed from the newest version to the oldest version_
 
 > **Note:** Version History for Advanced Netherite 1.0 (Forge) [can be viewed here!](Version-History-v1)
 
+#### Advanced Netherite 2.4.1
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 26.1.2
+🌎 Update pt_br.json (Thanks PrincessStellar)
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "neoforge": {
+    "26.1.2": 8032291
+  },
+  "fabric": {
+    "26.1.2": 8032290
+  }
+}
+````
+
+***
+
+#### Advanced Netherite 2.4.0
+Changelog:
+````markdown
+✨ Add variants of netherite spears
+🌎 Add vi_vn.json (Thanks Nhand)
+🌎 Update nl_nl.json
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "neoforge": {
+    "1.21.11": 7968145
+  },
+  "fabric": {
+    "1.21.11": 7968144
+  }
+}
+````
+
+***
+
 #### Advanced Netherite 2.3.1
 Changelog:
 ````markdown
-⬆️ Update mod to Minecraft 1.21.9
+⬆️ Update mod to Minecraft 1.21.11 (NeoForge & Fabric)
+⬆️ Update mod to Minecraft 1.21.10 (NeoForge & Fabric)
+⬆️ Update mod to Minecraft 1.21.9 (NeoForge & Fabric)
 🐛 Fix additional ore drops not properly checking for silk touch (Forge/NeoForge)
 ````
 
@@ -15,6 +60,8 @@ Available Minecraft versions + file-id:
 ````json
 {
   "neoforge": {
+    "1.21.11": 7343456,
+    "1.21.10": 7081174,
     "1.21.9": 7069282,
     "1.21.8": 7039377,
     "1.21.5": 7039375,
@@ -27,6 +74,8 @@ Available Minecraft versions + file-id:
     "1.21.1": 7039368
   },
   "fabric": {
+    "1.21.11": 7343454,
+    "1.21.10": 7081173,
     "1.21.9": 7069281,
     "1.21.8": 7039376,
     "1.21.5": 7039373,
