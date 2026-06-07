@@ -15,7 +15,7 @@ Content
 * [Tools](Tools)
 
 Technical
-* Configuration & settings (WIP)
+* [Configuration & settings](Configuration)
 * [Version History](Version-History-v2)
 
 ***
@@ -29,6 +29,6 @@ Content
 * [Tools](Tools-v1)
 
 Technical
-* [Configuration](Configuration)
+* [Configuration](Configuration-v1)
 * [Developing](Developing)
 * [Version History](Version-History-v1)
