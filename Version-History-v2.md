@@ -4,6 +4,29 @@ _Listed from the newest version to the oldest version_
 
 > **Note:** Version History for Advanced Netherite 1.0 (Forge) [can be viewed here!](Version-History-v1)
 
+#### Advanced Netherite 2.4.2
+Changelog:
+````markdown
+⬆️ Update mod to Minecraft 26.2
+🌎 Update vi_vn.json
+⚡ Internal changes to handling of matching durability bar colors feature
+🐛 Fix matching durability bar colors not being applicable to spears
+````
+
+Available Minecraft versions + file-id:
+````json
+{
+  "neoforge": {
+    "26.2": 8292503
+  },
+  "fabric": {
+    "26.2": 8292502
+  }
+}
+````
+
+***
+
 #### Advanced Netherite 2.4.1
 Changelog:
 ````markdown
